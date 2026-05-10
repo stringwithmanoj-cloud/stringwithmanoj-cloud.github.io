@@ -6,7 +6,7 @@
     <title>Portfolio | Strings With Manoj</title>
     <meta
       name="description"
-      content="Watch performance videos, explore artist highlights, and discover the live work of Strings With Manoj."
+      content="View the full portfolio gallery of performance videos and photos from Strings With Manoj."
     />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -55,8 +55,9 @@
           </a>
           <div class="hidden items-center gap-8 text-sm uppercase tracking-[0.24em] text-white/70 md:flex">
             <a href="index.html" class="nav-link">Home</a>
-            <a href="#showcase" class="nav-link">Showcase</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
             <a href="#videos" class="nav-link">Videos</a>
+            <a href="#photos" class="nav-link">Photos</a>
             <a href="#connect" class="nav-link">Connect</a>
           </div>
           <a
@@ -69,63 +70,24 @@
       </header>
 
       <main>
-        <section class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
-          <div class="reveal grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center">
-            <div class="space-y-6">
-              <p class="text-sm uppercase tracking-[0.35em] text-sky/80">Portfolio</p>
-              <h1 class="font-display text-5xl font-semibold leading-none text-white sm:text-6xl lg:text-7xl">
-                Real performance work, presented with clarity and style.
-              </h1>
-              <p class="max-w-2xl text-lg leading-8 text-white/72">
-                This page showcases the visual and musical identity behind Strings With Manoj. Explore featured performance videos, artist imagery, and the kind of work that helps clients feel confident before they book.
-              </p>
-            </div>
-            <div class="hero-frame hero-frame-small shadow-soft">
-              <img src="profile_pic.jpeg" alt="Portrait of Manoj holding guitar" class="hero-photo" />
-              <div class="hero-badge">
-                <p class="text-[0.7rem] uppercase tracking-[0.3em] text-white/55">Artist Portfolio</p>
-                <h2 class="mt-2 font-display text-4xl font-semibold text-white">Strings With Manoj</h2>
-                <p class="mt-3 text-sm leading-7 text-white/72">
-                  A performance identity built for weddings, cultural programs, social media, and live audience moments.
-                </p>
-              </div>
-            </div>
+        <section id="gallery" class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+          <div class="reveal rounded-[2rem] border border-white/10 bg-white/5 px-6 py-12 shadow-soft sm:px-8 lg:px-12">
+            <p class="text-center text-sm uppercase tracking-[0.35em] text-sky/80">Portfolio</p>
+            <h1 class="mt-4 text-center font-display text-5xl font-semibold leading-none text-white sm:text-6xl lg:text-7xl">
+              Photos and videos in one clean gallery.
+            </h1>
+            <p class="mx-auto mt-5 max-w-2xl text-center text-base leading-8 text-white/70 sm:text-lg">
+              Browse the full collection below.
+            </p>
           </div>
         </section>
 
-        <section id="showcase" class="mx-auto max-w-7xl px-5 py-6 lg:px-10">
-          <div class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
-            <article class="reveal media-card media-photo">
-              <div class="media-copy">
-                <p class="text-sm uppercase tracking-[0.34em] text-accent/80">Featured Image</p>
-                <h2 class="mt-3 font-display text-4xl font-semibold text-white">A visual style that feels confident, modern, and stage-ready.</h2>
-                <p class="mt-4 max-w-xl text-white/72">
-                  A strong portfolio is more than a name and phone number. It should communicate personality, professionalism, and the experience clients can expect on stage.
-                </p>
-              </div>
-            </article>
-
-            <article class="reveal rounded-[2rem] border border-white/10 bg-white/5 p-8">
-              <p class="text-sm uppercase tracking-[0.35em] text-accent/80">What This Work Fits</p>
-              <div class="mt-6 grid gap-4">
-                <div class="mini-panel">Wedding entries, couple moments, and reception features</div>
-                <div class="mini-panel">Café gigs, lounge nights, and acoustic spotlight performances</div>
-                <div class="mini-panel">Singer collaborations, cover videos, and creator content shoots</div>
-                <div class="mini-panel">Stage programs, branded events, and audience-engagement segments</div>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="videos" class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
-          <div class="mb-10 reveal">
+        <section id="videos" class="mx-auto max-w-7xl px-5 py-8 lg:px-10">
+          <div class="mb-8 reveal">
             <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Videos</p>
-            <h2 class="mt-3 font-display text-4xl font-semibold text-white sm:text-5xl">
-              Performance clips that help visitors hear the vibe before they call.
-            </h2>
           </div>
 
-          <div class="grid gap-6 lg:grid-cols-2">
+          <div class="media-grid media-grid-videos">
             <article class="reveal video-panel">
               <div class="video-wrap">
                 <video controls preload="metadata" poster="profile_pic.jpeg">
@@ -133,15 +95,7 @@
                   Your browser does not support the video tag.
                 </video>
               </div>
-              <div class="mt-5 space-y-3">
-                <p class="text-sm uppercase tracking-[0.32em] text-sky/80">Featured Cover</p>
-                <h3 class="font-display text-3xl font-semibold text-white">Janam Janam</h3>
-                <p class="text-white/72">
-                  A melodic performance highlight that reflects emotional control, expressive phrasing, and a polished presentation style suited for romantic and intimate event moments.
-                </p>
-              </div>
             </article>
-
             <article class="reveal video-panel">
               <div class="video-wrap">
                 <video controls preload="metadata" poster="profile_pic.jpeg">
@@ -149,14 +103,84 @@
                   Your browser does not support the video tag.
                 </video>
               </div>
-              <div class="mt-5 space-y-3">
-                <p class="text-sm uppercase tracking-[0.32em] text-sky/80">Live Mood Session</p>
-                <h3 class="font-display text-3xl font-semibold text-white">Kabhi Na Kabhi Guitar</h3>
-                <p class="text-white/72">
-                  A performance sample that shows tonal warmth and stage-ready musical flow, ideal for clients looking for live ambience with a memorable human touch.
-                </p>
+            </article>
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="WhatsApp Video 2026-05-10 at 9.46.26 PM.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
               </div>
             </article>
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="WhatsApp Video 2026-05-10 at 9.46.39 PM.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </article>
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="WhatsApp Video 2026-05-10 at 9.50.10 PM.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </article>
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="WhatsApp Video 2026-05-10 at 9.50.10 PM (1).mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </article>
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="WhatsApp Video 2026-05-10 at 9.50.10 PM (2).mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="photos" class="mx-auto max-w-7xl px-5 py-10 lg:px-10">
+          <div class="mb-8 reveal">
+            <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Photos</p>
+          </div>
+
+          <div class="media-grid media-grid-photos">
+            <article class="reveal photo-panel"><img src="profile_pic.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 8.58.40 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 8.58.41 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.15 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.15 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.16 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.16 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.16 PM (2).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.18 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.18 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.19 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.50.19 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.52.56 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.52.57 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.01 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.01 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.03 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.08 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.09 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.09 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.10 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.10 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.10 PM (2).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.10 PM (3).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.11 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.11 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.12 PM.jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
+            <article class="reveal photo-panel"><img src="WhatsApp Image 2026-05-10 at 9.53.12 PM (1).jpeg" alt="Strings With Manoj portfolio photo" loading="lazy" /></article>
           </div>
         </section>
 
@@ -164,12 +188,12 @@
           <div class="reveal rounded-[2rem] border border-white/10 bg-panel/80 p-8 shadow-soft lg:p-12">
             <div class="grid gap-8 lg:grid-cols-[1fr_1fr]">
               <div>
-                <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Let’s Connect</p>
+                <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Let's Connect</p>
                 <h2 class="mt-4 font-display text-4xl font-semibold text-white sm:text-5xl">
                   Ready for bookings, collaborations, and performance inquiries.
                 </h2>
                 <p class="mt-5 max-w-xl text-lg leading-8 text-white/72">
-                  If you like the sound and the visual style, the next step is simple. Reach out directly and start the conversation.
+                  Reach out directly for live shows, collaborations, and events.
                 </p>
               </div>
 
