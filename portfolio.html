@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Strings With Manoj</title>
+    <meta
+      name="description"
+      content="Watch performance videos, explore artist highlights, and discover the live work of Strings With Manoj."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              base: "#0b0d12",
+              panel: "#121722",
+              ink: "#edf2f7",
+              muted: "#b6c0cf",
+              line: "#263041",
+              accent: "#f59e0b",
+              accentTwo: "#fb7185",
+              sky: "#38bdf8",
+            },
+            fontFamily: {
+              display: ["Cormorant Garamond", "serif"],
+              body: ["Manrope", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 18px 70px rgba(8, 15, 30, 0.35)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-base font-body text-ink selection:bg-accent selection:text-black">
+    <div class="site-shell">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="grid-overlay"></div>
+
+      <header class="sticky top-0 z-50 border-b border-white/10 bg-base/80 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10">
+          <a href="index.html" class="font-display text-3xl font-semibold tracking-wide text-white">
+            Strings With Manoj
+          </a>
+          <div class="hidden items-center gap-8 text-sm uppercase tracking-[0.24em] text-white/70 md:flex">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="#showcase" class="nav-link">Showcase</a>
+            <a href="#videos" class="nav-link">Videos</a>
+            <a href="#connect" class="nav-link">Connect</a>
+          </div>
+          <a
+            href="index.html#contact"
+            class="rounded-full border border-accent/60 bg-accent px-5 py-2 text-sm font-semibold text-black transition hover:-translate-y-0.5"
+          >
+            Book Manoj
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+          <div class="reveal grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+            <div class="space-y-6">
+              <p class="text-sm uppercase tracking-[0.35em] text-sky/80">Portfolio</p>
+              <h1 class="font-display text-5xl font-semibold leading-none text-white sm:text-6xl lg:text-7xl">
+                Real performance work, presented with clarity and style.
+              </h1>
+              <p class="max-w-2xl text-lg leading-8 text-white/72">
+                This page showcases the visual and musical identity behind Strings With Manoj. Explore featured performance videos, artist imagery, and the kind of work that helps clients feel confident before they book.
+              </p>
+            </div>
+            <div class="hero-frame hero-frame-small shadow-soft">
+              <img src="profile_pic.jpeg" alt="Portrait of Manoj holding guitar" class="hero-photo" />
+              <div class="hero-badge">
+                <p class="text-[0.7rem] uppercase tracking-[0.3em] text-white/55">Artist Portfolio</p>
+                <h2 class="mt-2 font-display text-4xl font-semibold text-white">Strings With Manoj</h2>
+                <p class="mt-3 text-sm leading-7 text-white/72">
+                  A performance identity built for weddings, cultural programs, social media, and live audience moments.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="showcase" class="mx-auto max-w-7xl px-5 py-6 lg:px-10">
+          <div class="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+            <article class="reveal media-card media-photo">
+              <div class="media-copy">
+                <p class="text-sm uppercase tracking-[0.34em] text-accent/80">Featured Image</p>
+                <h2 class="mt-3 font-display text-4xl font-semibold text-white">A visual style that feels confident, modern, and stage-ready.</h2>
+                <p class="mt-4 max-w-xl text-white/72">
+                  A strong portfolio is more than a name and phone number. It should communicate personality, professionalism, and the experience clients can expect on stage.
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal rounded-[2rem] border border-white/10 bg-white/5 p-8">
+              <p class="text-sm uppercase tracking-[0.35em] text-accent/80">What This Work Fits</p>
+              <div class="mt-6 grid gap-4">
+                <div class="mini-panel">Wedding entries, couple moments, and reception features</div>
+                <div class="mini-panel">Café gigs, lounge nights, and acoustic spotlight performances</div>
+                <div class="mini-panel">Singer collaborations, cover videos, and creator content shoots</div>
+                <div class="mini-panel">Stage programs, branded events, and audience-engagement segments</div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="videos" class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+          <div class="mb-10 reveal">
+            <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Videos</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold text-white sm:text-5xl">
+              Performance clips that help visitors hear the vibe before they call.
+            </h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-2">
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="janam_janam.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="mt-5 space-y-3">
+                <p class="text-sm uppercase tracking-[0.32em] text-sky/80">Featured Cover</p>
+                <h3 class="font-display text-3xl font-semibold text-white">Janam Janam</h3>
+                <p class="text-white/72">
+                  A melodic performance highlight that reflects emotional control, expressive phrasing, and a polished presentation style suited for romantic and intimate event moments.
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal video-panel">
+              <div class="video-wrap">
+                <video controls preload="metadata" poster="profile_pic.jpeg">
+                  <source src="kabhi_na_kabhi_guitar.mp4" type="video/mp4" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+              <div class="mt-5 space-y-3">
+                <p class="text-sm uppercase tracking-[0.32em] text-sky/80">Live Mood Session</p>
+                <h3 class="font-display text-3xl font-semibold text-white">Kabhi Na Kabhi Guitar</h3>
+                <p class="text-white/72">
+                  A performance sample that shows tonal warmth and stage-ready musical flow, ideal for clients looking for live ambience with a memorable human touch.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="connect" class="mx-auto max-w-7xl px-5 pb-16 lg:px-10">
+          <div class="reveal rounded-[2rem] border border-white/10 bg-panel/80 p-8 shadow-soft lg:p-12">
+            <div class="grid gap-8 lg:grid-cols-[1fr_1fr]">
+              <div>
+                <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Let’s Connect</p>
+                <h2 class="mt-4 font-display text-4xl font-semibold text-white sm:text-5xl">
+                  Ready for bookings, collaborations, and performance inquiries.
+                </h2>
+                <p class="mt-5 max-w-xl text-lg leading-8 text-white/72">
+                  If you like the sound and the visual style, the next step is simple. Reach out directly and start the conversation.
+                </p>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <a href="tel:+916202731971" class="contact-tile">
+                  <span class="contact-label">Call</span>
+                  <strong>+91 6202731971</strong>
+                </a>
+                <a href="mailto:stringwithmanoj@gmail.com" class="contact-tile">
+                  <span class="contact-label">Email</span>
+                  <strong>stringwithmanoj@gmail.com</strong>
+                </a>
+                <a
+                  href="https://www.instagram.com/stringwithmanoj/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="contact-tile"
+                >
+                  <span class="contact-label">Instagram</span>
+                  <strong>@stringwithmanoj</strong>
+                </a>
+                <a href="index.html" class="contact-tile">
+                  <span class="contact-label">Homepage</span>
+                  <strong>Back to main site</strong>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/10 px-5 py-8 text-center text-sm text-white/50 lg:px-10">
+        <p><span id="year"></span> Strings With Manoj. Portfolio website ready for direct static hosting.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

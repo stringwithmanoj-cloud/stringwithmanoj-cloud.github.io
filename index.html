@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strings With Manoj | Live Guitarist & Performer</title>
+    <meta
+      name="description"
+      content="Strings With Manoj is a professional guitarist portfolio for live performances, private events, studio sessions, and collaborations."
+    />
+    <meta
+      name="keywords"
+      content="Strings With Manoj, guitarist portfolio, live performer, event guitarist, acoustic guitar, stage performer"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              base: "#0b0d12",
+              panel: "#121722",
+              ink: "#edf2f7",
+              muted: "#b6c0cf",
+              line: "#263041",
+              accent: "#f59e0b",
+              accentTwo: "#fb7185",
+              sky: "#38bdf8",
+            },
+            fontFamily: {
+              display: ["Cormorant Garamond", "serif"],
+              body: ["Manrope", "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 18px 70px rgba(8, 15, 30, 0.35)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-base font-body text-ink selection:bg-accent selection:text-black">
+    <div class="site-shell">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="grid-overlay"></div>
+
+      <header class="sticky top-0 z-50 border-b border-white/10 bg-base/80 backdrop-blur-xl">
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-10">
+          <a href="index.html" class="font-display text-3xl font-semibold tracking-wide text-white">
+            Strings With Manoj
+          </a>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            class="inline-flex items-center rounded-full border border-white/15 px-4 py-2 text-xs font-bold uppercase tracking-[0.24em] text-white md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            Menu
+          </button>
+
+          <div class="hidden items-center gap-8 text-sm uppercase tracking-[0.24em] text-white/70 md:flex">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#highlights" class="nav-link">Highlights</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a
+              href="portfolio.html"
+              class="rounded-full border border-accent/60 bg-accent px-5 py-2 font-semibold text-black transition hover:-translate-y-0.5"
+            >
+              Portfolio
+            </a>
+          </div>
+        </nav>
+
+        <div id="mobile-menu" class="mx-5 mb-4 hidden rounded-3xl border border-white/10 bg-white/5 p-5 md:hidden">
+          <div class="flex flex-col gap-4 text-sm uppercase tracking-[0.22em] text-white/75">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#highlights" class="nav-link">Highlights</a>
+            <a href="#contact" class="nav-link">Contact</a>
+            <a href="portfolio.html" class="nav-link">Portfolio</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="mx-auto grid min-h-[92vh] max-w-7xl items-center gap-10 px-5 py-16 lg:grid-cols-[1.02fr_0.98fr] lg:px-10">
+          <div class="reveal space-y-8">
+            <div class="inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs uppercase tracking-[0.34em] text-white/70">
+              <span class="h-2 w-2 rounded-full bg-accent"></span>
+              Live Guitarist For Events & Collaborations
+            </div>
+
+            <div class="space-y-5">
+              <p class="text-sm uppercase tracking-[0.35em] text-sky/80">Acoustic Soul. Stage Energy. Real Connection.</p>
+              <h1 class="max-w-4xl font-display text-6xl font-semibold leading-none text-white sm:text-7xl lg:text-8xl">
+                Music that makes your event feel personal, premium, and unforgettable.
+              </h1>
+              <p class="max-w-2xl text-lg leading-8 text-white/72 sm:text-xl">
+                Live guitar performances by Manoj are shaped for weddings, private gatherings,
+                cafes, cultural programs, reels, and stage shows where mood, melody, and audience connection matter.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-4 sm:flex-row">
+              <a
+                href="portfolio.html"
+                class="rounded-full bg-accent px-7 py-4 text-center text-sm font-extrabold uppercase tracking-[0.22em] text-black transition hover:-translate-y-1"
+              >
+                View Portfolio
+              </a>
+              <a
+                href="#contact"
+                class="rounded-full border border-white/15 bg-white/5 px-7 py-4 text-center text-sm font-bold uppercase tracking-[0.22em] text-white transition hover:border-sky/60 hover:bg-sky/10"
+              >
+                Contact Now
+              </a>
+            </div>
+
+            <div class="grid max-w-2xl grid-cols-3 gap-4">
+              <div class="stat-card">
+                <p class="stat-number">150+</p>
+                <p class="stat-label">Live Appearances</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-number">8+</p>
+                <p class="stat-label">Years On Stage</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-number">100%</p>
+                <p class="stat-label">Mood Based Sets</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="hero-frame shadow-soft">
+              <img src="profile_pic.jpeg" alt="Manoj with guitar" class="hero-photo" />
+              <div class="hero-shade"></div>
+              <div class="hero-topnote">
+                <span>Solo Performer</span>
+                <span>Event Guitarist</span>
+                <span>Session Friendly</span>
+              </div>
+              <div class="hero-badge">
+                <p class="text-[0.7rem] uppercase tracking-[0.3em] text-white/55">Featured Performer</p>
+                <h2 class="mt-2 font-display text-4xl font-semibold text-white">Manoj</h2>
+                <p class="mt-3 text-sm leading-7 text-white/80">
+                  Bringing expressive guitar work, clean stage presence, and a memorable live atmosphere for special occasions and creative collaborations.
+                </p>
+                <div class="hero-strip">
+                  <div>
+                    <span class="hero-strip-label">Best For</span>
+                    <strong>Weddings, cafes, stage shows</strong>
+                  </div>
+                  <div>
+                    <span class="hero-strip-label">Style</span>
+                    <strong>Melodic, warm, audience-aware</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="mx-auto max-w-7xl px-5 py-8 lg:px-10">
+          <div class="reveal about-panel grid gap-6 rounded-[2rem] border border-white/10 p-8 lg:grid-cols-[0.78fr_1.22fr] lg:p-12">
+            <div>
+              <p class="text-sm uppercase tracking-[0.35em] text-accent/80">About</p>
+              <h2 class="mt-4 font-display text-4xl font-semibold text-white sm:text-5xl">
+                A guitarist focused on emotion, atmosphere, and strong stage presence.
+              </h2>
+            </div>
+            <div style="color: aliceblue;" class="about-copy space-y-5 text-base leading-8 sm:text-lg">
+              <p>
+                Strings With Manoj is the performance identity of Manoj, a guitarist known for creating musical moments that feel intimate, expressive, and full of character. Each set is shaped to suit the energy of the event and leave a lasting impression on the audience.
+              </p>
+              <p>
+                From elegant acoustic arrangements to more energetic live features, Manoj brings refined musicianship, visual presence, and thoughtful song selection that work beautifully across both modern and traditional settings.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+          <div class="mb-10 reveal">
+            <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Services</p>
+            <h2 class="mt-3 font-display text-4xl font-semibold text-white sm:text-5xl">
+              Designed for live experiences that deserve memorable music.
+            </h2>
+          </div>
+
+          <div class="grid gap-6 lg:grid-cols-3">
+            <article class="feature-card reveal">
+              <p class="feature-index">01</p>
+              <h3 class="feature-title">Weddings & Private Events</h3>
+              <p class="feature-copy">
+                Elegant guitar-led sets for entrances, couple moments, family functions, receptions, and intimate celebrations.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <p class="feature-index">02</p>
+              <h3 class="feature-title">Cafes, Lounges & Venues</h3>
+              <p class="feature-copy">
+                Smooth acoustic and unplugged sessions that create a premium mood for cafes, restaurants, and lifestyle spaces.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <p class="feature-index">03</p>
+              <h3 class="feature-title">Studio & Creator Collaborations</h3>
+              <p class="feature-copy">
+                Guitar support for singers, short-form video creators, branded content, music covers, and collaborative stage acts.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="highlights" class="mx-auto max-w-7xl px-5 py-4 lg:px-10">
+          <div class="grid gap-6 lg:grid-cols-[1fr_1fr]">
+            <div class="reveal rounded-[2rem] border border-white/10 bg-[linear-gradient(140deg,rgba(56,189,248,0.14),rgba(255,255,255,0.03))] p-8">
+              <p class="text-sm uppercase tracking-[0.35em] text-sky/80">Why Audiences Remember It</p>
+              <div class="mt-6 grid gap-4">
+                <div class="mini-panel">Strong audience connection with polished stage behavior</div>
+                <div class="mini-panel">Flexible set styling for acoustic, romantic, upbeat, or cinematic moods</div>
+                <div class="mini-panel">Suitable for solo moments, featured sets, and collaborative performances</div>
+                <div class="mini-panel">Easy direct communication for event planning and quick coordination</div>
+              </div>
+            </div>
+
+            <div class="reveal rounded-[2rem] border border-white/10 bg-[linear-gradient(155deg,rgba(245,158,11,0.16),rgba(255,255,255,0.04))] p-8">
+              <p class="text-sm uppercase tracking-[0.35em] text-accent/85">Performance Snapshot</p>
+              <div class="mt-6 space-y-5 text-white/76">
+                <p>
+                  Every performance is shaped with melody, groove, and crowd awareness so the music feels curated for the occasion, not simply repeated.
+                </p>
+                <p>
+                  Whether the setting calls for soulful instrumental ambience or a visually strong featured set, the focus remains on authenticity, timing, and musical detail.
+                </p>
+                <a
+                  href="portfolio.html"
+                  class="inline-flex rounded-full border border-white/15 px-6 py-3 text-sm font-bold uppercase tracking-[0.22em] text-white transition hover:border-accent hover:bg-black/20"
+                >
+                  Explore Work
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="mx-auto max-w-7xl px-5 py-16 lg:px-10">
+          <div class="reveal rounded-[2rem] border border-white/10 bg-panel/80 p-8 shadow-soft lg:p-12">
+            <div class="grid gap-8 lg:grid-cols-[1fr_1fr]">
+              <div class="space-y-5">
+                <p class="text-sm uppercase tracking-[0.35em] text-accent/80">Contact</p>
+                <h2 class="font-display text-4xl font-semibold text-white sm:text-5xl">
+                  Book live music that adds warmth, style, and presence to the moment.
+                </h2>
+                <p class="max-w-xl text-lg leading-8 text-white/72">
+                  For bookings, collaborations, cafe performances, weddings, and live sessions, connect directly through phone, email, or Instagram.
+                </p>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <a href="tel:+916202731971" class="contact-tile">
+                  <span class="contact-label">Mobile</span>
+                  <strong>+91 6202731971</strong>
+                </a>
+                <a href="mailto:stringwithmanoj@gmail.com" class="contact-tile">
+                  <span class="contact-label">Email</span>
+                  <strong>stringwithmanoj@gmail.com</strong>
+                </a>
+                <a
+                  href="https://www.instagram.com/stringwithmanoj/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="contact-tile"
+                >
+                  <span class="contact-label">Instagram</span>
+                  <strong>@stringwithmanoj</strong>
+                </a>
+                <a href="portfolio.html" class="contact-tile">
+                  <span class="contact-label">Portfolio</span>
+                  <strong>View videos & highlights</strong>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t border-white/10 px-5 py-8 text-center text-sm text-white/50 lg:px-10">
+        <p><span id="year"></span> Strings With Manoj. Crafted for live performance, real bookings, and strong first impressions.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
